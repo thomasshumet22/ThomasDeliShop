@@ -1,0 +1,11 @@
+===== ORDER SUMMARY =====
+Sandwich 1:
+4" White (toasted) - $8.75
+   Meats: Steak (extra), Chicken
+   Cheeses: American
+   Toppings: Lettuce, Peppers, Onions
+   Sauces: Mayo
+Drink 1: Small drink (Sprite) - $2.00
+Chips 1: Lays chips - $1.50
+-------------------------
+TOTAL: $12.25

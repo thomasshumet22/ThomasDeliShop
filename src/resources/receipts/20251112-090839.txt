@@ -1,0 +1,8 @@
+ORDER SUMMARY
+ - 4" wheat - $7.25
+   Meats: chicken
+   Cheeses: provolone
+   Toppings: lettuce, mushroom, pickles
+   Sauces: vinaigrette
+--------------------------
+TOTAL: $7.25

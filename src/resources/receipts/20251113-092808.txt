@@ -1,0 +1,14 @@
+ORDER SUMMARY
+Date: Thursday, Nov 13, 2025  09:28
+-------------------------
+===== ORDER SUMMARY =====
+Sandwich 1:
+8" Wheat (toasted) - $13.50
+   Meats: Steak (extra), Chicken
+   Cheeses: American
+   Toppings: Lettuce, Peppers, Onions
+   Sauces: Ranch
+Drink 1: Small drink (Sprite) - $2.00
+Chips 1: Doritos chips - $1.50
+-------------------------
+TOTAL: $17.00

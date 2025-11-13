@@ -1,0 +1,13 @@
+ORDER SUMMARY
+Date: Wednesday, Nov 12, 2025  15:43
+-------------------------
+===== ORDER SUMMARY =====
+Sandwich 1:
+8" White (toasted) - $13.50
+   Meats: Steak (extra), Chicken
+   Cheeses: Swiss
+   Toppings: Lettuce, Jalapenos
+   Sauces: Mayo
+Drink 1: Medium drink (Sprite) - $2.50
+-------------------------
+TOTAL: $16.00

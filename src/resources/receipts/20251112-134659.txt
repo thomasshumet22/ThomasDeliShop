@@ -1,0 +1,14 @@
+ORDER SUMMARY
+Date: Wednesday, Nov 12, 2025  13:46
+-------------------------
+===== ORDER SUMMARY =====
+Sandwich 1:
+8" Rye (toasted) - $10.50
+   Meats: Steak
+   Cheeses: American
+   Toppings: Lettuce, Peppers, Onions
+   Sauces: Mayo, Ketchup, Ranch
+Drink 1: Small drink (Coke) - $2.00
+Chips 1: Doritos chips - $1.50
+-------------------------
+TOTAL: $14.00
